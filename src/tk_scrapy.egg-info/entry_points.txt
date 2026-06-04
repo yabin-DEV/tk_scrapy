@@ -1,0 +1,2 @@
+[console_scripts]
+tk-scrapy = tk_scrapy.cli:main

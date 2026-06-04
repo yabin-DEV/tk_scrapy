@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ' *)",
+      "Bash(timeout 15 python -c ' *)",
+      "Bash(python -m pytest -v)",
+      "Bash(timeout 60 python -c ' *)",
+      "Bash(timeout 120 python -c ' *)",
+      "Bash(timeout 90 python -c ' *)",
+      "Bash(timeout 180 python -c ' *)",
+      "Bash(timeout 300 python -c ' *)",
+      "Bash(rm -f output/probe_hashtag.xlsx output/probe_hashtag.discover.sqlite)",
+      "Bash(rm -f output/probe.discover.sqlite)",
+      "Bash(python -m pytest -q)",
+      "Bash(timeout 600 python -c ' *)",
+      "Bash(rm -f output/france_leads.xlsx output/france_leads.discover.sqlite)",
+      "Bash(python -u -c ' *)",
+      "Bash(python *)",
+      "Bash(Select-String *)",
+      "Bash(Remove-Item \"output\\\\germany_leads.discover.sqlite\" -ErrorAction SilentlyContinue)",
+      "Bash(pip freeze *)",
+      "Bash(pip show *)"
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+crawler:
+  concurrency: 2
+  min_delay_seconds: 2.0
+  max_delay_seconds: 6.0
+  retries: 3
+  navigation_timeout_ms: 45000
+  blocked_cooldown_seconds: 180
+  headless: true
+  save_raw: true
+  user_agent:
+
+regions:
+  default:
+    locale: en-US
+    timezone_id: America/New_York
+    accept_language: en-US,en;q=0.9
+    proxy:
+
+  us:
+    locale: en-US
+    timezone_id: America/New_York
+    accept_language: en-US,en;q=0.9
+    proxy:
+
+  jp:
+    locale: ja-JP
+    timezone_id: Asia/Tokyo
+    accept_language: ja-JP,ja;q=0.9,en-US;q=0.6,en;q=0.5
+    proxy:
+
+  br:
+    locale: pt-BR
+    timezone_id: America/Sao_Paulo
+    accept_language: pt-BR,pt;q=0.9,en-US;q=0.5,en;q=0.4
+    proxy:
+
+  id:
+    locale: id-ID
+    timezone_id: Asia/Jakarta
+    accept_language: id-ID,id;q=0.9,en-US;q=0.5,en;q=0.4
+    proxy:
+
+classification:
+  min_category_confidence: 0.35
